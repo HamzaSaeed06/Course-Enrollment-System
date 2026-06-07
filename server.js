@@ -5,6 +5,8 @@ import connectDB from "./src/config/db.js";
 
 connectDB();
 
-app.listen(configs.PORT, () =>{
-    console.log(`server is running on port ${configs.PORT}`);
-});
+// app.listen(configs.PORT, () =>{
+//     console.log(`server is running on port ${configs.PORT}`);
+// });
+
+export default app;
