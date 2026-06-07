@@ -14,4 +14,8 @@ app.use("/api/auth", authRoutes);
 app.use("/api/courses", courseRoutes);
 app.use("/api/enrollments", enrollmentRoutes);
 
+app.get("/", (req, res) => {
+  res.json({ message: "API is running" });
+});
+
 export default app;
